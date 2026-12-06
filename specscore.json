@@ -1,15 +1,15 @@
 {
-    "version": "0.59.5",
+    "version": "0.60.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.59.5/specscore_0.59.5_windows_amd64.zip",
+            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.60.0/specscore_0.60.0_windows_amd64.zip",
             "bin": [
                 "specscore.exe"
             ],
-            "hash": "0246fc6ce1ff5349a5f6999544a348d9aceefaa802ae118109f0abdce9d96c9c"
+            "hash": "23c9475d3e39811509f596a9f23f795a1e5c20892027aa5a85bcb6bde899034d"
         }
     },
     "homepage": "https://specscore.md",
     "license": "Apache-2.0",
-    "description": "SpecScore CLI — lint, validate, and navigate Markdown specifications."
+    "description": "SpecsCore CLI — lint, validate, and navigate Markdown specifications."
 }
