@@ -1,12 +1,12 @@
 {
-    "version": "0.62.0",
+    "version": "0.63.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.62.0/specscore_0.62.0_windows_amd64.zip",
+            "url": "https://github.com/specscore/specscore-cli/releases/download/v0.63.0/specscore_0.63.0_windows_amd64.zip",
             "bin": [
                 "specscore.exe"
             ],
-            "hash": "7e8348bc9ced164fc9b1cb6a099344b46de893e7f12508182012366568ef83da"
+            "hash": "4618b1988ceca351c519ae5d48f48d6e5af54fd933029198a0947fbb9850f8b8"
         }
     },
     "homepage": "https://specscore.md",
