@@ -1,6 +1,6 @@
 # SpecScore Scoop Bucket
 
-[Scoop](https://scoop.sh/) bucket for [SpecScore](https://specscore.md) CLIs.
+[Scoop](https://scoop.sh/) bucket for [SpecScore](https://specscore.org) CLIs.
 
 ## Install
 
